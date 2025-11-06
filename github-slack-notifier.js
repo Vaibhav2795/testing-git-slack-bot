@@ -10,7 +10,7 @@ const GITHUB_REPO =
   "https://github.com/Vaibhav2795/testing-git-slack-bot"
 const SLACK_WEBHOOK_URL = process.env.SLACK_WEBHOOK_URL
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN // Optional: for private repos or higher rate limits
-const CHECK_INTERVAL = (1 / 2) * 60 * 1000 // 30 seconds in milliseconds
+const CHECK_INTERVAL = 5 * 60 * 1000 // 5 minutes in milliseconds
 
 // Extract owner and repo from GitHub URL
 function parseGitHubRepo(repoUrl) {
